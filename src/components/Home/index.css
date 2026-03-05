@@ -1,0 +1,31 @@
+.home-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/home-lg-bg.png');
+  background-size: cover;
+  height: 100vh;
+  padding: 40px;
+  color: #ffffff;
+}
+
+.home-content {
+  max-width: 600px;
+}
+
+.home-heading {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.home-description {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.find-jobs-button {
+  background-color: #6366f1;
+  color: #ffffff;
+  border: none;
+  height: 45px;
+  width: 150px;
+  border-radius: 6px;
+  cursor: pointer;
+}

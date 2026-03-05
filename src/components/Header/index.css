@@ -1,0 +1,24 @@
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  height: 70px;
+  background-color: #202020;
+}
+.nav-heading {
+  display: flex;
+  padding-right: 10px;
+}
+.nav-Header {
+  margin-right: 10px;
+  color: #ffffff;
+  text-decoration: none;
+}
+.logout-button {
+  color: #ffffff;
+  padding: 8px;
+  border-radius: 4px;
+  border: none;
+  background-color: #6366f1;
+}

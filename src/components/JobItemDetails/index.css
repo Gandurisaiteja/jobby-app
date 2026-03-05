@@ -1,0 +1,32 @@
+.description-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.skills-lists {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0;
+  margin-top: 15px;
+}
+
+.each-skill-list {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  width: 30%;
+  margin-bottom: 20px;
+}
+
+.each-skill-list-img {
+  width: 40px;
+  margin-right: 10px;
+}
+
+.similar-jobs-list {
+  list-style-type: none;
+  display: flex;
+}
+.job-card{
+  margin: 5px;
+}
